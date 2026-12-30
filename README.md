@@ -31,7 +31,7 @@ Each security tool in a CI/CD pipeline writes its own report in its own format. 
 | Frontend | Next.js 15, React 19, TypeScript, Tailwind CSS, Recharts |
 | Backend | Python, FastAPI, SQLAlchemy, Pydantic |
 | Database | SQLite or MySQL |
-| Integrations | GitHub App, GitHub OAuth, GitHub Actions, Gemini API, Claude API |
+| Integrations | GitHub App, GitHub OAuth, GitHub Actions, Gemini API |
 
 ## Security
 
